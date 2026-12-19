@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="نموذج تعليمي للصفحة الرئيسية لوزارة المالية العراقية">
+  <title>وزارة المالية | جمهورية العراق</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="top-strip"></div>
+  <header class="site-header">
+    <div class="container header-main">
+      <div class="header-tools">
+        <div class="utility-links">
+          <a href="#contact"><span class="utility-icon">✉</span> البريد الإلكتروني</a>
+          <a href="#contact"><span class="utility-icon">☏</span> المقترحات والشكاوى</a>
+          <button class="language-button" type="button"><span>◎</span> العربية <b>⌄</b></button>
+        </div>
+        <form class="search-box" id="searchForm">
+          <button type="submit" aria-label="بحث">⌕</button>
+          <input type="search" placeholder="اكتب هنا ما تبحث عنه" aria-label="ابحث في الموقع">
+        </form>
+      </div>
+      <a class="brand" href="#" aria-label="وزارة المالية - الرئيسية">
+        <img src="assets/ministry-logo.png" alt="شعار جمهورية العراق ووزارة المالية">
+      </a>
+    </div>
+  </header>
+
+  <button class="menu-toggle" aria-label="فتح القائمة" aria-expanded="false">☰</button>
+  <nav class="main-nav" aria-label="القائمة الرئيسية">
+    <div class="container nav-content">
+      <a class="nav-link active" href="#">الرئيسية</a>
+      <div class="nav-item"><a class="nav-link" href="#about">معلومات عن الوزارة <span>⌄</span></a><div class="submenu"><a href="#about">نبذة عن الوزارة</a><a href="#about">الرؤية والرسالة</a></div></div>
+      <div class="nav-item"><a class="nav-link" href="#entities">الهيئات <span>⌄</span></a><div class="submenu"><a href="#entities">الهيئات التابعة</a><a href="#entities">التشكيلات</a></div></div>
+      <div class="nav-item"><a class="nav-link" href="#departments">دوائر الوزارة <span>⌄</span></a><div class="submenu"><a href="#departments">دوائر الوزارة</a></div></div>
+      <div class="nav-item"><a class="nav-link" href="#banks">المصارف <span>⌄</span></a><div class="submenu"><a href="#banks">المصارف الحكومية</a></div></div>
+      <div class="nav-item"><a class="nav-link" href="#companies">الشركات <span>⌄</span></a><div class="submenu"><a href="#companies">الشركات العامة</a></div></div>
+      <div class="nav-item"><a class="nav-link" href="#laws">القوانين والأنظمة <span>⌄</span></a><div class="submenu"><a href="#laws">القوانين</a><a href="#laws">التعليمات</a></div></div>
+      <div class="nav-item"><a class="nav-link" href="#reports">الإصدارات <span>⌄</span></a><div class="submenu"><a href="#reports">التقارير والإصدارات</a></div></div>
+      <div class="nav-item"><a class="nav-link" href="#budget">الأموال العامة <span>⌄</span></a><div class="submenu"><a href="#budget">الموازنة العامة</a></div></div>
+      <div class="nav-item"><a class="nav-link" href="#agreements">الاتفاقيات والاستثمارات <span>⌄</span></a><div class="submenu"><a href="#agreements">الاتفاقيات</a></div></div>
+    </div>
+  </nav>
+
+  <main>
+    <section class="hero container" aria-label="إعلانات الوزارة">
+      <div class="slider" id="heroSlider">
+        <a class="slide active" href="#budget" aria-label="موازنة المواطن 2024">
+          <img src="assets/banner-budget.webp" alt="مستند موازنة المواطن 2024">
+        </a>
+        <a class="slide" href="#about" aria-label="معالي وزير المالية">
+          <img src="assets/banner-minister.webp" alt="معالي وزير المالية - السيرة الذاتية">
+        </a>
+        <div class="slider-dots" aria-label="اختيار الإعلان">
+          <button class="dot active" data-slide="0" aria-label="الإعلان الأول"></button>
+          <button class="dot" data-slide="1" aria-label="الإعلان الثاني"></button>
+        </div>
+        <button class="slider-arrow prev" aria-label="الإعلان السابق">‹</button>
+        <button class="slider-arrow next" aria-label="الإعلان التالي">›</button>
+      </div>
+    </section>
+
+    <section class="news-section container" id="news">
+      <div class="section-heading"><span class="heading-line"></span><h1>أخبار الوزارة</h1><span class="heading-line"></span></div>
+      <div class="news-layout">
+        <article class="featured-news">
+          <div class="news-photo ministry-watermark"><img src="assets/ministry-logo.png" alt=""></div>
+          <div class="featured-copy"><span class="eyebrow">أخبار الوزارة</span><h2>وزارة المالية تتابع الملفات المالية والاقتصادية</h2><p>متابعة مستمرة للخطط والبرامج المالية بما يسهم في دعم الاقتصاد الوطني وتحقيق التنمية.</p><a href="#news">قراءة المزيد <b>←</b></a></div>
+        </article>
+        <div class="news-list">
+          <article class="news-item"><div class="news-thumb thumb-one">وزارة<br>المالية</div><div><time>12 / 9 / 2026</time><h3>وزير المالية: نتعامل مع الأزمة الاقتصادية كفرصة للتسريع بالإصلاح</h3><p>التأكيد على مواصلة العمل وتطوير الأداء المالي...</p></div></article>
+          <article class="news-item"><div class="news-thumb thumb-two">الأخبار<br>والنشاطات</div><div><time>10 / 9 / 2026</time><h3>وزارة المالية تعلن عن متابعة الإجراءات المالية</h3><p>ضمن جهود الوزارة لتعزيز الشفافية...</p></div></article>
+          <article class="news-item"><div class="news-thumb thumb-three">بيانات<br>رسمية</div><div><time>08 / 9 / 2026</time><h3>بيان صادر عن وزارة المالية</h3><p>تفاصيل ومعلومات حول آخر المستجدات...</p></div></article>
+          <a class="all-news" href="#news">عرض جميع الأخبار <span>←</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="services-section" id="services">
+      <div class="container">
+        <div class="section-heading"><span class="heading-line"></span><h2>الخدمات والروابط الإلكترونية</h2><span class="heading-line"></span></div>
+        <div class="service-banners">
+          <a class="service-banner citizen" href="#budget"><span class="service-icon">♧</span><div><h3>موازنة المواطن</h3><p>كل مواطن شريك في الموازنة<br>تعرف على حقوقك وأولويات الإنفاق</p><b>المزيد ←</b></div></a>
+          <a class="service-banner e-services" href="#links"><span class="service-icon">▤</span><div><h3>الخدمات الإلكترونية</h3><p>كل ما تحتاجه من خدمات ومعلومات<br>عبر بوابة إلكترونية واحدة</p><b>الدخول للخدمات ←</b></div></a>
+          <a class="service-banner open-budget" href="#budget"><span class="service-icon">⌑</span><div><h3>موقع الموازنة المفتوح</h3><p>بيانات ومعلومات الموازنة<br>بكل شفافية ووضوح</p><b>استكشف الآن ←</b></div></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="budget-section container" id="budget">
+      <div class="section-heading"><span class="heading-line"></span><h2>النفقات التقديرية</h2><span class="heading-line"></span></div>
+      <div class="budget-cards">
+        <article class="budget-card"><span>♧</span><strong>25</strong><b>تريليون دينار</b><small>خدمات ومشاريع تنموية</small></article>
+        <article class="budget-card dark"><span>♡</span><strong>8</strong><b>تريليون دينار</b><small>قطاع الصحة والرعاية</small></article>
+        <article class="budget-card"><span>▱</span><strong>15</strong><b>تريليون دينار</b><small>التعليم والبنية التحتية</small></article>
+      </div>
+    </section>
+
+    <section class="info-section container" id="reports">
+      <div class="info-grid">
+        <a class="info-card" href="#reports"><span>▥</span><h3>معلومات تعريفية بوزارة المالية</h3><p>تعرف على مهام الوزارة والدوائر والتشكيلات التابعة لها.</p><b>التفاصيل ←</b></a>
+        <a class="info-card" href="#reports"><span>▤</span><h3>التقارير المالية</h3><p>التقارير والبيانات المالية والإحصاءات المنشورة.</p><b>التفاصيل ←</b></a>
+        <a class="info-card" href="#reports"><span>⌕</span><h3>البحوث والدراسات</h3><p>الدراسات والأبحاث المتعلقة بالشأن المالي والاقتصادي.</p><b>التفاصيل ←</b></a>
+      </div>
+    </section>
+
+    <section class="documents-section container" id="laws">
+      <div class="section-heading"><span class="heading-line"></span><h2>وثائق مميزة</h2><span class="heading-line"></span></div>
+      <div class="document-grid">
+        <a href="#laws"><span class="doc-icon">▧</span><b>الموازنة العامة</b><small>الوثائق والتفاصيل</small></a>
+        <a href="#laws"><span class="doc-icon">▤</span><b>التقارير المالية</b><small>الإصدارات الرسمية</small></a>
+        <a href="#laws"><span class="doc-icon">▣</span><b>الحسابات الختامية</b><small>البيانات السنوية</small></a>
+        <a href="#laws"><span class="doc-icon">▱</span><b>القوانين والأنظمة</b><small>التشريعات والتعليمات</small></a>
+        <a href="#laws"><span class="doc-icon">⌑</span><b>القرارات والتعليمات</b><small>القرارات الرسمية</small></a>
+      </div>
+    </section>
+
+    <!-- القسم المضاف: نموذج إضافة البريد والهاتف والاسم والنص -->
+    <section class="contact-form-section container" id="contact-form">
+      <div class="section-heading"><span class="heading-line"></span><h2>أضف معلوماتك</h2><span class="heading-line"></span></div>
+      <form class="contact-form" id="contactForm">
+        <div class="form-group">
+          <label for="fullName">الاسم الكامل</label>
+          <input type="text" id="fullName" name="fullName" placeholder="أدخل اسمك الكامل" required>
+        </div>
+        <div class="form-group">
+          <label for="email">البريد الإلكتروني</label>
+          <input type="email" id="email" name="email" placeholder="example@domain.com" required>
+        </div>
+        <div class="form-group">
+          <label for="phone">رقم الهاتف</label>
+          <input type="tel" id="phone" name="phone" placeholder="+964 7XX XXX XXXX" required>
+        </div>
+        <div class="form-group">
+          <label for="message">النص / الرسالة</label>
+          <textarea id="message" name="message" rows="4" placeholder="اكتب رسالتك أو ملاحظاتك هنا..." required></textarea>
+        </div>
+        <button type="submit" class="submit-btn">إرسال المعلومات</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="contact">
+    <div class="container footer-content">
+      <div class="footer-brand"><img src="assets/ministry-logo.png" alt="شعار وزارة المالية"><p>جمهورية العراق<br>وزارة المالية</p></div>
+      <div><h3>روابط مهمة</h3><a href="#about">عن الوزارة</a><a href="#entities">الهيئات والدوائر</a><a href="#laws">القوانين والأنظمة</a></div>
+      <div><h3>خدمات الوزارة</h3><a href="#services">الخدمات الإلكترونية</a><a href="#budget">الموازنة العامة</a><a href="#reports">التقارير المالية</a></div>
+      <div><h3>تواصل معنا</h3><a href="mailto:info@mof.gov.iq">البريد الإلكتروني</a><a href="#contact">المقترحات والشكاوى</a><a href="#contact">اتصل بنا</a></div>
+    </div>
+    <div class="footer-bottom">© وزارة المالية - جمهورية العراق | تصميم تعليمي غير رسمي</div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
